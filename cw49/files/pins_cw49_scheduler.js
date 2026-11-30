@@ -75,13 +75,13 @@
  },
  {
   "board": "Christmas Printables for Kids",
-  "title": "Christmas Wall Art for Kids Room, 30 Woodland Christmas Prints",
-  "description": "Christmas wall art for a kids room: a fox carrying a tree, a bear and bunny reading a story, a penguin with a wreath, a mouse with presents and a deer with a bird. Choose from 30 colorful woodland prints to print and frame at home. Cyber Week: 50% off in the shop until December 1. Printable poster PDFs in A2 + 2:3 ratio (16x24 in), instant download from GraphicsCamp on Etsy.",
-  "link": "https://www.etsy.com/listing/4604914759?utm_source=pinterest&utm_medium=social&utm_campaign=cw49_pin08",
-  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw49/cw49c_08_4604914759.png?v=1",
+  "title": "Advent Calendar for Kids Printable, Calm Christmas Countdown Starts December 1",
+  "description": "Advent starts today! Print this calm advent calendar and give kids one kind or calming activity for each of the 24 days before Christmas, like making a warm drink, writing a kind note or watching the snow. A gentle countdown for ADHD and autistic kids. Cyber Week: 50% off in the shop until December 1. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
+  "link": "https://www.etsy.com/listing/4615998302?utm_source=pinterest&utm_medium=social&utm_campaign=cw49_pin08",
+  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw49/cw49a_1_4615998302.png?v=1",
   "ts": 1796148000,
   "when": "2026-12-01T20:00:00",
-  "alt": "Christmas Wall Art for Kids Room, 30 Woodland Christmas Prints. Printable from GraphicsCamp on Etsy, instant download."
+  "alt": "Advent Calendar for Kids Printable, Calm Christmas Countdown Starts December 1. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
   "board": "Pink Christmas Decor",
@@ -114,14 +114,14 @@
   "alt": "Morning and Bedtime Routine Bundle, Picture Routine Posters for Kids. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
-  "board": "Pink Christmas Decor",
-  "title": "Pink Christmas Nursery Decor, Fox, Polar Bear and Snowman Prints",
-  "description": "Pink Christmas nursery decor: a fox and a polar bear in pink scarves, a reindeer, a snowman with a pink hat and a pink rocking horse. A set of 6 printable posters for a sweet baby or toddler room at Christmas. Printable poster PDFs in A2 + 2:3 ratio (16x24 in), instant download from GraphicsCamp on Etsy.",
-  "link": "https://www.etsy.com/listing/4624280188?utm_source=pinterest&utm_medium=social&utm_campaign=cw49_pin12",
-  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw49/cw49c_12_4624280188.png?v=1",
+  "board": "Christmas Printables for Kids",
+  "title": "Elf Arrival Letter Printable, Christmas Elf Kit with 24 Days of Elf Ideas",
+  "description": "A printable Christmas elf kit: a hello from the North Pole arrival letter, 24 daily elf notes, an idea planner, a kindness calendar and a goodbye letter. Easy elf ideas that take 5 minutes at night, ready to print at home. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
+  "link": "https://www.etsy.com/listing/4626997399?utm_source=pinterest&utm_medium=social&utm_campaign=cw49_pin12",
+  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw49/cw49e_1_4626997399.png?v=1",
   "ts": 1796223600,
   "when": "2026-12-02T17:00:00",
-  "alt": "Pink Christmas Nursery Decor, Fox, Polar Bear and Snowman Prints. Printable from GraphicsCamp on Etsy, instant download."
+  "alt": "Elf Arrival Letter Printable, Christmas Elf Kit with 24 Days of Elf Ideas. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
   "board": "Christmas Printables for Kids",
@@ -214,14 +214,14 @@
   "alt": "Chore Chart and Room Reset Bundle for Kids, Picture Chores and Room Homes. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
-  "board": "Pink Christmas Decor",
-  "title": "Pink Christmas Decor Ideas, Pink Christmas Bundle Printables",
-  "description": "Pink Christmas decor ideas for your walls: Santa with a present, a polar bear in a pink scarf, pink ornaments, plus gift tags and bingo cards from the same set. 26 prints, 24 tags and 30 bingo cards in one pink bundle. Printable PDFs: posters in A2 + 2:3 ratio, gift tags and bingo in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
-  "link": "https://www.etsy.com/listing/4624273985?utm_source=pinterest&utm_medium=social&utm_campaign=cw49_pin22",
-  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw49/cw49c_22_4624273985.png?v=1",
+  "board": "Christmas Printables for Kids",
+  "title": "Kindness Advent Calendar for Kids, Printable Christmas Countdown",
+  "description": "A kindness advent calendar for kids: 24 gentle activities like baking holiday treats, drawing a snowman and sharing something they are grateful for. Print it, hang it up and start any day in December. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
+  "link": "https://www.etsy.com/listing/4615998302?utm_source=pinterest&utm_medium=social&utm_campaign=cw49_pin22",
+  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw49/cw49a_2_4615998302.png?v=1",
   "ts": 1796396400,
   "when": "2026-12-04T17:00:00",
-  "alt": "Pink Christmas Decor Ideas, Pink Christmas Bundle Printables. Printable from GraphicsCamp on Etsy, instant download."
+  "alt": "Kindness Advent Calendar for Kids, Printable Christmas Countdown. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
   "board": "Christmas Printables for Kids",
@@ -244,14 +244,14 @@
   "alt": "Kids Christmas Decor Bundle, Woodland Prints, Gift Tags and Bingo. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
-  "board": "Pink Christmas Decor",
-  "title": "Pink Ornament Christmas Print, Pink Christmas Tree Wall Art",
-  "description": "A pink ornament Christmas print: three bow ornaments hanging from a holly branch in soft pink and red. Part of a set of 6 pink Christmas tree posters you print and frame at home. Printable poster PDFs in A2 + 2:3 ratio (16x24 in), instant download from GraphicsCamp on Etsy.",
-  "link": "https://www.etsy.com/listing/4624273661?utm_source=pinterest&utm_medium=social&utm_campaign=cw49_pin25",
-  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw49/cw49c_25_4624273661.png?v=1",
+  "board": "Christmas Printables for Kids",
+  "title": "Elf Ideas for Kids, Printable Christmas Elf Notes and Idea Planner",
+  "description": "Elf ideas for kids without the stress: 24 easy daily notes from your Christmas elf plus an idea planner with a supply list. Print the pages, cut the notes and enjoy a magical December with little prep. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
+  "link": "https://www.etsy.com/listing/4626997399?utm_source=pinterest&utm_medium=social&utm_campaign=cw49_pin25",
+  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw49/cw49e_2_4626997399.png?v=1",
   "ts": 1796425200,
   "when": "2026-12-05T01:00:00",
-  "alt": "Pink Ornament Christmas Print, Pink Christmas Tree Wall Art. Printable from GraphicsCamp on Etsy, instant download."
+  "alt": "Elf Ideas for Kids, Printable Christmas Elf Notes and Idea Planner. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
   "board": "Chore Chart for Kids",

@@ -125,13 +125,13 @@
  },
  {
   "board": "Christmas Printables for Kids",
-  "title": "Christmas Activities for Kids, Calm Printables for Winter Break",
-  "description": "Christmas activities for kids at home: a gift social story and holiday helper chore cards from a bundle of 8 calm Christmas printables. Visual supports for ADHD and autistic kids during the break. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
-  "link": "https://www.etsy.com/listing/4618485132?utm_source=pinterest&utm_medium=social&utm_campaign=cw50_pin13",
-  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw50/cw50c_13_4618485132.png?v=1",
+  "title": "Christmas Elf Notes Printable, 24 Easy Elf Ideas and Letters for Kids",
+  "description": "Christmas elf notes for every morning: 24 short, funny, kind notes, 4 special notes, 4 blank notes and an arrival and goodbye letter. A printable elf kit that makes December magical in minutes. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
+  "link": "https://www.etsy.com/listing/4626997399?utm_source=pinterest&utm_medium=social&utm_campaign=cw50_pin13",
+  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw50/cw50e_1_4626997399.png?v=1",
   "ts": 1796839200,
   "when": "2026-12-09T20:00:00",
-  "alt": "Christmas Activities for Kids, Calm Printables for Winter Break. Printable from GraphicsCamp on Etsy, instant download."
+  "alt": "Christmas Elf Notes Printable, 24 Easy Elf Ideas and Letters for Kids. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
   "board": "Chore Chart for Kids",
@@ -174,14 +174,14 @@
   "alt": "Christmas Feelings Cards, Gnome Calm Down Cards for Kids. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
-  "board": "Pink Christmas Decor",
-  "title": "Christmas Bingo Cards, 30 Pink Picture Bingo Cards Printable",
-  "description": "Christmas bingo cards in pink: trees, wreaths, Santa, bows and Let It Snow pictures on 30 printable bingo cards with calling cards. Fun for school parties, playdates and family nights. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
-  "link": "https://www.etsy.com/listing/4624253374?utm_source=pinterest&utm_medium=social&utm_campaign=cw50_pin18",
-  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw50/cw50c_18_4624253374.png?v=1",
+  "board": "Christmas Printables for Kids",
+  "title": "Christmas Countdown for Kids, Calm Advent Calendar Printable",
+  "description": "A calm Christmas countdown: 24 kind and calming activities in one printable advent calendar. A gentle way to count down the days with ADHD and autistic kids, starting any day in December. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
+  "link": "https://www.etsy.com/listing/4615998302?utm_source=pinterest&utm_medium=social&utm_campaign=cw50_pin18",
+  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw50/cw50a_1_4615998302.png?v=1",
   "ts": 1796925600,
   "when": "2026-12-10T20:00:00",
-  "alt": "Christmas Bingo Cards, 30 Pink Picture Bingo Cards Printable. Printable from GraphicsCamp on Etsy, instant download."
+  "alt": "Christmas Countdown for Kids, Calm Advent Calendar Printable. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
   "board": "Christmas Printables for Kids",
@@ -325,13 +325,13 @@
  },
  {
   "board": "Christmas Printables for Kids",
-  "title": "Santa Letter Template, Fill In Letter to Santa for Kids",
-  "description": "A Santa letter template kids can fill in themselves: their name and age, what they did well this year, three Christmas wishes and a treat for Santa and the reindeer. Print at home in minutes. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
-  "link": "https://www.etsy.com/listing/4626960853?utm_source=pinterest&utm_medium=social&utm_campaign=cw50_pin33",
-  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw50/cw50s_2_4626960853.png?v=1",
+  "title": "Elf Goodbye Letter Printable, Christmas Elf Kit for Kids",
+  "description": "Saying goodbye to your Christmas elf: a sweet goodbye letter for Christmas Eve is part of the elf kit with arrival letter, 24 daily notes and an idea planner. Print at home, instant download. Printable PDF in A4 + US Letter, instant download from GraphicsCamp on Etsy.",
+  "link": "https://www.etsy.com/listing/4626997399?utm_source=pinterest&utm_medium=social&utm_campaign=cw50_pin33",
+  "image_url": "https://raw.githubusercontent.com/danielastankova/graphicscamp-pins/main/cw50/cw50e_2_4626997399.png?v=1",
   "ts": 1797184800,
   "when": "2026-12-13T20:00:00",
-  "alt": "Santa Letter Template, Fill In Letter to Santa for Kids. Printable from GraphicsCamp on Etsy, instant download."
+  "alt": "Elf Goodbye Letter Printable, Christmas Elf Kit for Kids. Printable from GraphicsCamp on Etsy, instant download."
  },
  {
   "board": "Christmas Printables for Kids",
